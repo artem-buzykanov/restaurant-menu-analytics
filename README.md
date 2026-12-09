@@ -4,6 +4,10 @@
 Разобрал, какие блюда и категории приносят выручку, какие нравятся гостям и что стоит поменять в меню.
 
 **Дашборд в Yandex DataLens:** [открыть дашборд](https://datalens.yandex/0hi70cpdb0xmj?_share_link=public)
+[![Дашборд](dashboard_part_1.png)](https://datalens.yandex/0hi70cpdb0xmj)
+[![Дашборд](dashboard_part_2.png)](https://datalens.yandex/0hi70cpdb0xmj)
+[![Дашборд](dashboard_part_3.png)](https://datalens.yandex/0hi70cpdb0xmj)
+[![Дашборд](dashboard_part_4.png)](https://datalens.yandex/0hi70cpdb0xmj)
 
 
 ## Стек
