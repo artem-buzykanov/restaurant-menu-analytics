@@ -5,6 +5,9 @@
 
 **Дашборд в Yandex DataLens:** [открыть дашборд](https://datalens.yandex/0hi70cpdb0xmj?_share_link=public)
 [![Дашборд](dashboard_part_1.png)](https://datalens.yandex/0hi70cpdb0xmj)
+[![Дашборд](dashboard_part_2.png)](https://datalens.yandex/0hi70cpdb0xmj)
+[![Дашборд](dashboard_part_3.png)](https://datalens.yandex/0hi70cpdb0xmj)
+
 
 
 
