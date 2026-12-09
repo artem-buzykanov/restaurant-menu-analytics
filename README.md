@@ -7,7 +7,7 @@
 [![Дашборд](dashboard_part_1.png)](https://datalens.yandex/0hi70cpdb0xmj)
 [![Дашборд](dashboard_part_2.png)](https://datalens.yandex/0hi70cpdb0xmj)
 [![Дашборд](dashboard_part_3.png)](https://datalens.yandex/0hi70cpdb0xmj)
-[![Дашборд](dashboard_part_4.png)](https://datalens.yandex/0hi70cpdb0xmj)
+
 
 
 ## Стек
